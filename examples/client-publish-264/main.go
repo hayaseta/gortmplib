@@ -9,8 +9,8 @@ import (
 	"net/url"
 	"time"
 
-	"github.com/bluenviron/gortmplib"
-	"github.com/bluenviron/gortsplib/v5/pkg/format"
+	"github.com/hayaseta/gortmplib"
+	"github.com/hayaseta/gortsplib/v5/pkg/format"
 )
 
 // This example shows how to:

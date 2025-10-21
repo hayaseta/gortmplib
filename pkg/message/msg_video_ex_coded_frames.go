@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/bluenviron/gortmplib/pkg/rawmessage"
+	"github.com/hayaseta/gortmplib/pkg/rawmessage"
 )
 
 // VideoExCodedFrames is a CodedFrames extended message.

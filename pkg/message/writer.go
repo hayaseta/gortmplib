@@ -3,8 +3,8 @@ package message
 import (
 	"io"
 
-	"github.com/bluenviron/gortmplib/pkg/bytecounter"
-	"github.com/bluenviron/gortmplib/pkg/rawmessage"
+	"github.com/hayaseta/gortmplib/pkg/bytecounter"
+	"github.com/hayaseta/gortmplib/pkg/rawmessage"
 )
 
 // Writer is a message writer.

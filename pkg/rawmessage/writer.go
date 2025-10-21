@@ -6,8 +6,8 @@ import (
 	"io"
 	"time"
 
-	"github.com/bluenviron/gortmplib/pkg/bytecounter"
-	"github.com/bluenviron/gortmplib/pkg/chunk"
+	"github.com/hayaseta/gortmplib/pkg/bytecounter"
+	"github.com/hayaseta/gortmplib/pkg/chunk"
 )
 
 type writerChunkStream struct {

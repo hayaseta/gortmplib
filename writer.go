@@ -6,15 +6,15 @@ import (
 	"time"
 
 	"github.com/abema/go-mp4"
-	"github.com/bluenviron/gortsplib/v5/pkg/format"
-	"github.com/bluenviron/mediacommon/v2/pkg/codecs/av1"
-	"github.com/bluenviron/mediacommon/v2/pkg/codecs/h264"
-	"github.com/bluenviron/mediacommon/v2/pkg/codecs/h265"
-	"github.com/bluenviron/mediacommon/v2/pkg/codecs/mpeg1audio"
+	"github.com/hayaseta/gortsplib/v5/pkg/format"
+	"github.com/hayaseta/mediacommon/v2/pkg/codecs/av1"
+	"github.com/hayaseta/mediacommon/v2/pkg/codecs/h264"
+	"github.com/hayaseta/mediacommon/v2/pkg/codecs/h265"
+	"github.com/hayaseta/mediacommon/v2/pkg/codecs/mpeg1audio"
 
-	"github.com/bluenviron/gortmplib/pkg/amf0"
-	"github.com/bluenviron/gortmplib/pkg/h264conf"
-	"github.com/bluenviron/gortmplib/pkg/message"
+	"github.com/hayaseta/gortmplib/pkg/amf0"
+	"github.com/hayaseta/gortmplib/pkg/h264conf"
+	"github.com/hayaseta/gortmplib/pkg/message"
 )
 
 var (

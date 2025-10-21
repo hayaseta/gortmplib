@@ -6,7 +6,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/bluenviron/gortmplib/pkg/bytecounter"
+	"github.com/hayaseta/gortmplib/pkg/bytecounter"
 )
 
 func TestWriter(t *testing.T) {
