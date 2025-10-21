@@ -3,7 +3,7 @@ package message
 import (
 	"fmt"
 
-	"github.com/bluenviron/gortmplib/pkg/rawmessage"
+	"github.com/hayaseta/gortmplib/pkg/rawmessage"
 )
 
 // AudioExChannelOrder is an audio channel order.

@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/bluenviron/gortmplib/pkg/bytecounter"
-	"github.com/bluenviron/gortmplib/pkg/rawmessage"
+	"github.com/hayaseta/gortmplib/pkg/bytecounter"
+	"github.com/hayaseta/gortmplib/pkg/rawmessage"
 )
 
 func allocateMessage(raw *rawmessage.Message) (Message, error) {

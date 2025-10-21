@@ -3,8 +3,8 @@ package message
 import (
 	"fmt"
 
-	"github.com/bluenviron/gortmplib/pkg/amf0"
-	"github.com/bluenviron/gortmplib/pkg/rawmessage"
+	"github.com/hayaseta/gortmplib/pkg/amf0"
+	"github.com/hayaseta/gortmplib/pkg/rawmessage"
 )
 
 // CommandAMF0 is a AMF0 command message.
