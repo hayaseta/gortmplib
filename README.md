@@ -53,9 +53,3 @@ Current limitations:
 |[Codec specifications](https://github.com/hayaseta/mediacommon#specifications)|codecs|
 |[Golang project layout](https://github.com/golang-standards/project-layout)|project layout|
 
-## Related projects
-
-* [MediaMTX](https://github.com/hayaseta/mediamtx)
-* [gortsplib](https://github.com/hayaseta/gortsplib)
-* [gohlslib](https://github.com/hayaseta/gohlslib)
-* [mediacommon](https://github.com/hayaseta/mediacommon)
